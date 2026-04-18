@@ -1,0 +1,20 @@
+/* Write your CSS here */
+
+.Home-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  background-size: cover;
+  height: 100vh;
+}
+
+.card-container{
+  background-color: #ffffff;
+  background-size: cover;
+  height: 40vh;
+  width: 50vw;
+  
+
+}
